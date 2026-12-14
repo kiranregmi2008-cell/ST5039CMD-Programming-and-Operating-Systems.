@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 This lab focuses on understanding basic C programming concepts and Linux operating system functionalities. It demonstrates process management, process identification, exit codes, standard input/output, and conditional execution using practical programs.
 
