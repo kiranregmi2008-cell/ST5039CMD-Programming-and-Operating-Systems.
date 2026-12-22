@@ -1,4 +1,4 @@
-# POSIX Threads, Multithreading and Race Conditions in C
+# POSIX Threads, Multithreading and Conditions in C
 
 ## Introduction
 This lab explores POSIX threads (pthreads) and multithreading in C programming. It covers thread creation, synchronization, concurrent and parallel execution, argument passing, and race conditions. Practical programs are implemented and tested using Kali Linux.
