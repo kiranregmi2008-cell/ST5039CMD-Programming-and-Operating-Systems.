@@ -1,7 +1,7 @@
-# POSIX Threads and Multithreading in C
+# POSIX Threads, Multithreading and Race Conditions in C
 
 ## Introduction
-This lab explores POSIX threads (pthreads) in C programming. It demonstrates how to create and manage threads, synchronize their execution, pass arguments, and understand concurrent and parallel execution using Kali Linux.
+This lab explores POSIX threads (pthreads) and multithreading in C programming. It covers thread creation, synchronization, concurrent and parallel execution, argument passing, and race conditions. Practical programs are implemented and tested using Kali Linux.
 
 ## Objectives
 - Understand the concept of multithreading.
@@ -10,9 +10,13 @@ This lab explores POSIX threads (pthreads) in C programming. It demonstrates how
 - Understand concurrent and parallel execution.
 - Pass arguments to threads using pointers.
 - Compare sequential and parallel execution.
-- Analyse thread performance and CPU utilisation.
+- Identify and understand race conditions.
+- Understand how threads share memory and resources.
+- Learn how `fork()` creates independent processes.
 
 ## Tasks Covered
+
+### 1. POSIX Threads and Multithreading
 1. Thread Creation without Join
 2. Thread Synchronization using `pthread_join()`
 3. Concurrent Execution of Two Threads
@@ -20,6 +24,15 @@ This lab explores POSIX threads (pthreads) in C programming. It demonstrates how
 5. Sequential Execution
 6. Parallel Execution using Two Threads
 7. Performance Comparison
+
+### 2. Threading and Race Conditions
+1. Bank Balance Program using Threads
+2. Identifying Race Conditions
+3. Log Buffer Program using Multiple Threads
+4. Understanding Shared Variables
+5. Understanding Read, Modify, and Write Operations
+6. Difference Between Processes and Threads
+7. Understanding Thread Registers, Stack, and Shared Memory
 
 ## Technologies Used
 - **Programming Language:** C
@@ -33,17 +46,26 @@ This lab explores POSIX threads (pthreads) in C programming. It demonstrates how
 Compile a C program using:
 
 ```bash
-gcc threads.c -o threads
+gcc filename.c -o filename -pthread
 ```
 
 Run the program:
 
 ```bash
-./threads (filename)
+./filename
 ```
 
+## Key Concepts Learned
+- **Multithreading:** Running multiple threads within a single process.
+- **Thread Synchronization:** Managing thread execution using `pthread_join()`.
+- **Concurrency:** Multiple threads making progress during overlapping periods.
+- **Parallelism:** Executing multiple tasks simultaneously.
+- **Race Condition:** Occurs when multiple threads access and modify shared data without proper synchronization.
+- **fork():** Creates a separate process with its own memory space.
+- **Shared Memory:** Threads share data, heap, and code, but have separate stacks and registers.
+
 ## Importance
-This lab provides practical knowledge of multithreading, thread synchronization, and parallel processing. It helps understand how multiple threads can improve program performance and utilise multicore processors efficiently.
+These practical exercises help understand how multithreading works, how race conditions occur, and why synchronization is important. They also demonstrate how parallel processing improves performance and how shared resources must be managed carefully.
 
 ## Conclusion
-Through this lab, I learned how to create, manage, and synchronize POSIX threads in C. I also understood the differences between sequential, concurrent, and parallel execution and their impact on program performance.
+Through these labs, I learned how to create and manage POSIX threads, perform concurrent and parallel execution, and identify race conditions in C programs. I also understood the importance of thread synchronization, memory sharing, and process management in operating systems.
